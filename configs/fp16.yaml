@@ -1,0 +1,4 @@
+model: Qwen/Qwen3-VL-4B-Instruct
+quantization: null
+gpu_memory_utilization: 0.90
+max_model_len: 8192

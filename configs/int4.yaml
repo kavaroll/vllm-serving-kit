@@ -1,0 +1,10 @@
+model: ./quantized/Qwen3-VL-4B-Instruct-int4
+quantization: compressed-tensors         
+gpu_memory_utilization: 0.90
+max_model_len: 8192
+
+compress:
+  base_model: Qwen/Qwen3-VL-4B-Instruct
+  save_path: ./quantized/Qwen3-VL-4B-Instruct-int4
+  scheme: W4A16          # 4-bit weight, 16-bit activation
+  calibration_samples: 512
